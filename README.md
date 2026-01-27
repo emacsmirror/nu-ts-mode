@@ -12,7 +12,7 @@ Issues and PRs are welcome, especially for better highlight or indent rules.
 
 ## Installation
 
-Install the `nu` Tree-Sitter grammar via `treesit-install-grammar`, or
+Install the `nu` Tree-Sitter grammar via `treesit-install-grammar`, or just use nix.
 
 ### Doom Emacs
 
