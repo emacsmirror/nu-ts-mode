@@ -1,3 +1,4 @@
+[![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 # Nushell major mode, powered by Tree-Sitter
 
 Major mode with a poorly chosen name for editing [Nushell](https://www.nushell.sh/) scripts.
