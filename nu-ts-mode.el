@@ -28,10 +28,6 @@
 (unless (treesit-available-p)
   (error "`nu-ts-mode` requires Emacs to be built with tree-sitter support"))
 
-(declare-function treesit-parser-create "treesit.c")
-(declare-function treesit-node-child-by-field-name "treesit.c")
-(declare-function treesit-node-type "treesit.c")
-
 (defgroup nu-ts nil
   "Major mode for editing Nushell scripts."
   :prefix "nu-ts-"
